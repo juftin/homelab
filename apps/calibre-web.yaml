@@ -6,11 +6,10 @@
 services:
     calibre-web:
         container_name: calibre-web
-        image: lscr.io/linuxserver/calibre-web:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/calibre-web:latest@sha256:4045c08f77e78e6c7f65ce5326186818af39ee54c9f339f71882920f20a92387
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/calibre-web:/config
-            - ${BOOKS_DIR}:/books
+            - ${BOOKS_DIR:-${MEDIA_ROOT}/media/books}:/books
             - ${DOCKER_DIRECTORY}/appdata/calibre:/calibre-config
         environment:
             PUID: ${PUID}

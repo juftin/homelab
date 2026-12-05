@@ -6,12 +6,11 @@
 services:
     calibre:
         container_name: calibre
-        image: lscr.io/linuxserver/calibre:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/calibre:latest@sha256:23fce5825b400333d106b72b460c93a378658ba81eb7bddf958b97a45b3a6345
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/calibre:/config
-            - ${BOOKS_DIR}:/books
-            - ${COMPLETED_DOWNLOADS}:/downloads
+            - ${BOOKS_DIR:-${MEDIA_ROOT}/media/books}:/books
+            - ${MEDIA_ROOT:-${COMPLETED_DOWNLOADS}}:/data
         environment:
             PUID: ${PUID}
             PGID: ${PGID}
