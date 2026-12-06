@@ -5,8 +5,7 @@
 services:
     heimdall:
         container_name: heimdall
-        image: lscr.io/linuxserver/heimdall:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/heimdall:latest@sha256:c1bc09647df96934c03dd43676330948826b8544e07878bc13bef86e95342cec
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/heimdall:/config
         environment:
