@@ -5,7 +5,7 @@
 services:
     plex:
         container_name: plex
-        image: lscr.io/linuxserver/plex:latest@sha256:31e4c2de666cd130bc389133b6c63af08912559d992370e52822f8f229185aef
+        image: lscr.io/linuxserver/plex:latest@sha256:45555824a9d1559dea24d68a41fa2feed4dfccd584a87314530add33585451ea
         network_mode: host
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/plex:/config
