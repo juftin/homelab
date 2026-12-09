@@ -6,7 +6,7 @@
 services:
     duckdns:
         container_name: duckdns
-        image: lscr.io/linuxserver/duckdns:latest@sha256:56366f7563434e224f4f4f5cde85eb2a8417827a6b83e1fd84e7d270134a272c
+        image: lscr.io/linuxserver/duckdns:latest@sha256:fc921e6f45c8f81a2d673e1b9e80b9f763a21de63039588db84a8c4c128eb2f1
         environment:
             PUID: ${PUID}
             PGID: ${PGID}
