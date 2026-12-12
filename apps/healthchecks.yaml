@@ -5,8 +5,7 @@
 services:
     healthchecks:
         container_name: healthchecks
-        image: lscr.io/linuxserver/healthchecks:latest
-        profiles: ["miscellaneous", "all"]
+        image: lscr.io/linuxserver/healthchecks:latest@sha256:5cfd84cb977047ca79e7aab04ae7f622dcc6b7fa8cd7ea4fb8d1bf2018d35497
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/healthchecks:/config
         environment:
