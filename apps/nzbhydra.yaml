@@ -5,7 +5,7 @@
 services:
     nzbhydra:
         container_name: nzbhydra
-        image: lscr.io/linuxserver/nzbhydra2:latest@sha256:9c825a872bb0c9e0c05ee98e236ad20e87c65b35877707663edf94cdaf999437
+        image: lscr.io/linuxserver/nzbhydra2:latest@sha256:fdaac2f6d2fc11e3d57da1200fd785433157d0678f120950522d4b0de66b4f24
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/nzbhydra:/config
             - ${MEDIA_ROOT:-${COMPLETED_DOWNLOADS}}:/data
