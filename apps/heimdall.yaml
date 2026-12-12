@@ -5,7 +5,7 @@
 services:
     heimdall:
         container_name: heimdall
-        image: lscr.io/linuxserver/heimdall:latest@sha256:c1bc09647df96934c03dd43676330948826b8544e07878bc13bef86e95342cec
+        image: lscr.io/linuxserver/heimdall:latest@sha256:05814ef2ee0ad03643050133f447983b31a9f9ac87cfed1bff8ec8e21415ac88
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/heimdall:/config
         environment:
