@@ -7,7 +7,7 @@
 services:
     litellm:
         container_name: litellm
-        image: ghcr.io/berriai/litellm:main-stable@sha256:316c6ca078b508527a05db43293262aef49b13b1e018259c7628bfc9f5c25799
+        image: ghcr.io/berriai/litellm:main-stable@sha256:64fa7b0363586fbf7bb4498d602cc41fe1b9419d2dda0851a3ff269ff11a3dbb
         depends_on:
             litellm-db:
                 condition: service_healthy
