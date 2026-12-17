@@ -7,7 +7,7 @@
 services:
     jellyfin:
         container_name: jellyfin
-        image: lscr.io/linuxserver/jellyfin:latest@sha256:9f26191bf81291cc4b5daf8459813b28bbeec8f3ded052d0c17cba892b261f6d
+        image: lscr.io/linuxserver/jellyfin:latest@sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/jellyfin:/config
             - ${TV_DIR:-${MEDIA_ROOT}/media/tv}:/data/tvshows
