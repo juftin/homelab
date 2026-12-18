@@ -6,7 +6,7 @@
 services:
     libreoffice:
         container_name: libreoffice
-        image: lscr.io/linuxserver/libreoffice:latest@sha256:ed014d3d292bfa6532de931a3214c00fedb503bf6a4201aea0bb4f8855755a3f
+        image: lscr.io/linuxserver/libreoffice:latest@sha256:b29ad44a9336a7df17e33cd1581cf592212b07d92a0718ce7d83d371618ed148
         environment:
             - PUID=${PUID}
             - PGID=${PGID}
