@@ -15,7 +15,6 @@ services:
             - ${BOOKS_DIR:-${MEDIA_ROOT}/media/books}:/books
         devices:
             - /dev/dri:/dev/dri
-            - /dev/dvb:/dev/dvb
         environment:
             PUID: ${PUID}
             PGID: ${PGID}
