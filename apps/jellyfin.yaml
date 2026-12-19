@@ -7,12 +7,11 @@
 services:
     jellyfin:
         container_name: jellyfin
-        image: lscr.io/linuxserver/jellyfin:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/jellyfin:latest@sha256:56ebae1f05cf14eee21da9321bc7e00f68c3522ac47091adb38b6104182710b9
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/jellyfin:/config
-            - ${TV_DIR}:/data/tvshows
-            - ${MOVIE_DIR}:/data/movies
+            - ${TV_DIR:-${MEDIA_ROOT}/media/tv}:/data/tvshows
+            - ${MOVIE_DIR:-${MEDIA_ROOT}/media/movies}:/data/movies
             - /dev/shm:/data/transcode
         networks:
             traefik:

@@ -5,11 +5,10 @@
 services:
     nzbhydra:
         container_name: nzbhydra
-        image: lscr.io/linuxserver/nzbhydra2:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/nzbhydra2:latest@sha256:d52ce7b5706f9b18367508fe8b6f2f492107f6b0387b8f619eae14319330240f
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/nzbhydra:/config
-            - ${COMPLETED_DOWNLOADS}:/downloads
+            - ${MEDIA_ROOT:-${COMPLETED_DOWNLOADS}}:/data
         environment:
             PUID: ${PUID}
             PGID: ${PGID}

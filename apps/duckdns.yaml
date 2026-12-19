@@ -6,8 +6,7 @@
 services:
     duckdns:
         container_name: duckdns
-        image: lscr.io/linuxserver/duckdns:latest
-        profiles: ["traefik", "core", "all"]
+        image: lscr.io/linuxserver/duckdns:latest@sha256:54b234dad43038a0c8192c3e4c295e0d2eab2dde7a4f247fadf5417bcde259ec
         environment:
             PUID: ${PUID}
             PGID: ${PGID}
