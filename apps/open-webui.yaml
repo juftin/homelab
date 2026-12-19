@@ -48,7 +48,7 @@ services:
 
     open-webui:
         container_name: open-webui
-        image: ghcr.io/open-webui/open-webui:latest@sha256:60a7f8f23f1bbc06771a55c304d2144c0839ecd0733dd19c564e80867ee00e40
+        image: ghcr.io/open-webui/open-webui:latest@sha256:f910de1a833329094ae470cf4dafadebd11dbc597e18a40023e6dc1ae551edd6
         networks:
             traefik:
             internal:
