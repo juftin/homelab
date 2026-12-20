@@ -6,7 +6,7 @@
 services:
     calibre-web:
         container_name: calibre-web
-        image: lscr.io/linuxserver/calibre-web:latest@sha256:39dd1ddce2d6f680abeaa5377c734fb0c13b3632778eeca4a37e94806c5d8f3a
+        image: lscr.io/linuxserver/calibre-web:latest@sha256:280408b88e21b7ea835ab8b2840ac042fe82b22dfa06623439dafe1c88ead430
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/calibre-web:/config
             - ${BOOKS_DIR:-${MEDIA_ROOT}/media/books}:/books
