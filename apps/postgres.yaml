@@ -6,8 +6,7 @@
 services:
     homelab-postgres:
         container_name: homelab-postgres
-        image: postgres:16.2
-        profiles: ["utilities", "all"]
+        image: postgres:16.16@sha256:ecbbbb0453093dc78b6b392958709fe7a7c631c1e860f0123ef4938c2c5246ea
         ports:
             - 5432:5432
         environment:

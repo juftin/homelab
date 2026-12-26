@@ -5,18 +5,16 @@
 services:
     plex:
         container_name: plex
-        image: lscr.io/linuxserver/plex:latest
-        profiles: ["media", "all"]
+        image: lscr.io/linuxserver/plex:latest@sha256:67a0607a3f48c68bc88d6be7973b23cda4ee83abea72b62e9a234c9e14d6b0df
         network_mode: host
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/plex:/config
-            - ${TV_DIR}:/tv
-            - ${MOVIE_DIR}:/movies
+            - ${TV_DIR:-${MEDIA_ROOT}/media/tv}:/tv
+            - ${MOVIE_DIR:-${MEDIA_ROOT}/media/movies}:/movies
             - ${TRANSCODE_DIR:-/dev/shm}:/transcode
-            - ${BOOKS_DIR}:/books
+            - ${BOOKS_DIR:-${MEDIA_ROOT}/media/books}:/books
         devices:
             - /dev/dri:/dev/dri
-            - /dev/dvb:/dev/dvb
         environment:
             PUID: ${PUID}
             PGID: ${PGID}
