@@ -162,6 +162,18 @@ to allow access from the internet and internally.
 host_whitelist = sabnzbd, sabnzbd.example.com
 ```
 
+For access through Traefik, enable `verify_xff_header` in Config → Special so
+SABnzbd can identify the client from the proxy's `X-Forwarded-For` header.
+Local network proxies are trusted by default when `xff_trusted_hosts` is empty.
+If that setting is populated, include the address of each trusted proxy; the
+explicit list replaces the default local network trust. Only trust proxies you
+control. See [SABnzbd's access guidance](https://sabnzbd.org/wiki/extra/access-denied.html).
+
+SABnzbd also checks the client against Config → General → External internet
+access. If clients connect from outside the local network, select an access
+mode appropriate for the OAuth-protected proxy and configure credentials if
+the selected mode requires them.
+
 Once you're done, restart the container and in the UI see that the
 completed downloads are mapped to `/downloads` and imcomplete downloads
 are mapped to `/incomplete-downloads`
