@@ -5,7 +5,7 @@
 services:
     sabnzbd:
         container_name: sabnzbd
-        image: lscr.io/linuxserver/sabnzbd:latest@sha256:361b58afad0cd626c467b70ee96380e8d06b7770146d5013271245fa3cc9590a
+        image: lscr.io/linuxserver/sabnzbd:latest@sha256:dfadf85afbfbc13e93454e6f281cfdfc0ede61f91430274c095d35905862466b
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/sabnzbd:/config
             - type: bind
