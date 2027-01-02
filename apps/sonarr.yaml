@@ -5,7 +5,7 @@
 services:
     sonarr:
         container_name: sonarr
-        image: lscr.io/linuxserver/sonarr:latest@sha256:d6bac2bcea29983e4588289bfcea8264639a7f2fce5d2a71af2c4283c15e9293
+        image: lscr.io/linuxserver/sonarr:latest@sha256:ef73b1d80bb71ca20de19b95079b714cab67b685ecf9e6b442cabdbb1da9fbd7
         volumes:
             - ${DOCKER_DIRECTORY}/appdata/sonarr:/config
             - type: bind
